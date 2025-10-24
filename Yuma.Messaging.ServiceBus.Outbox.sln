@@ -34,6 +34,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Build", "src\Build\Build.cs
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuma.Messaging.ServiceBus.Outbox", "src\Yuma.Messaging.ServiceBus.Outbox\Yuma.Messaging.ServiceBus.Outbox.csproj", "{63999287-535A-42FB-AC47-D38F708F410E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuma.Messaging.ServiceBus.Outbox.Integration.Tests", "src\Yuma.Messaging.ServiceBus.Outbox.Integration.Tests\Yuma.Messaging.ServiceBus.Outbox.Integration.Tests.csproj", "{49F1939D-5437-4D5C-806F-DEA96B8F1BBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuma.Messaging.ServiceBus.Outbox.Migrations", "src\Yuma.Messaging.ServiceBus.Outbox.Migrations\Yuma.Messaging.ServiceBus.Outbox.Migrations.csproj", "{AD6AD411-55E4-4FAA-AAC4-0AF22B9E7719}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yuma.Messaging.ServiceBus.Outbox.Tests", "src\Yuma.Messaging.ServiceBus.Outbox.Tests\Yuma.Messaging.ServiceBus.Outbox.Tests.csproj", "{5027E7BE-3D8D-4395-925F-1C65216B7C1C}"
 EndProject
 Global
@@ -55,6 +59,14 @@ Global
 		{5027E7BE-3D8D-4395-925F-1C65216B7C1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5027E7BE-3D8D-4395-925F-1C65216B7C1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5027E7BE-3D8D-4395-925F-1C65216B7C1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49F1939D-5437-4D5C-806F-DEA96B8F1BBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49F1939D-5437-4D5C-806F-DEA96B8F1BBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49F1939D-5437-4D5C-806F-DEA96B8F1BBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49F1939D-5437-4D5C-806F-DEA96B8F1BBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD6AD411-55E4-4FAA-AAC4-0AF22B9E7719}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD6AD411-55E4-4FAA-AAC4-0AF22B9E7719}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD6AD411-55E4-4FAA-AAC4-0AF22B9E7719}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD6AD411-55E4-4FAA-AAC4-0AF22B9E7719}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{25368FF5-3597-441A-9CBD-83134C55AE91} = {0D0F586E-803B-478B-A436-39DB4D68DEF3}

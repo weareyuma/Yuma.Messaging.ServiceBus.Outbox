@@ -27,6 +27,7 @@
 
    <ItemGroup>
       <InternalsVisibleTo Include="$(AssemblyName).Tests"/>
+      <InternalsVisibleTo Include="$(AssemblyName).Integration.Tests"/>
    </ItemGroup>
 
    <!-- https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#packing-an-icon-image-file -->
@@ -35,7 +36,22 @@
    </ItemGroup>
 
    <ItemGroup>
+      <PackageReference Include="Azure.Messaging.ServiceBus"/>
+      <PackageReference Include="Be.Stateless.Extensions"/>
+      <PackageReference Include="Microsoft.Data.SqlClient"/>
+      <PackageReference Include="Microsoft.Extensions.Options"/>
       <PackageReference Include="Microsoft.SourceLink.GitHub"/>
+      <PackageReference Include="System.Linq.Async"/>
+      <PackageReference Include="Yuma.Messaging.Abstractions"/>
+      <PackageReference Include="Yuma.Messaging.ServiceBus.Xml"/>
+      <PackageReference Include="Yuma.Messaging.Xml"/>
+   </ItemGroup>
+
+   <ItemGroup>
+      <ProjectReference Include="..\Yuma.Messaging.ServiceBus.Outbox.Migrations\Yuma.Messaging.ServiceBus.Outbox.Migrations.csproj">
+         <PrivateAssets>all</PrivateAssets>
+         <IncludeAssets>compile</IncludeAssets>
+      </ProjectReference>
    </ItemGroup>
 
 </Project>
