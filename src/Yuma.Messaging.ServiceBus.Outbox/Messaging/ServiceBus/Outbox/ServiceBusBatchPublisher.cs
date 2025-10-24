@@ -1,13 +1,13 @@
 #region Copyright & License
 
 // Copyright © 2024-2025 Yuma
-//
+// 
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
-//
+// 
 // http://www.apache.org/licenses/LICENSE-2.0
-//
+// 
 // Unless required by applicable law or agreed to in writing, software
 // distributed under the License is distributed on an "AS IS" BASIS,
 // WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
@@ -35,6 +35,8 @@ public class ServiceBusBatchPublisher : IBatchMessagePublisher<ServiceBusMessage
 		_logger = logger;
 	}
 
+	#region IBatchMessagePublisher<ServiceBusMessage> Members
+
 	[SuppressMessage("Performance", "CA1848:Use the LoggerMessage delegates")] // TODO https://learn.microsoft.com/en-us/dotnet/core/extensions/high-performance-logging?WT.mc_id=DOP-MVP-4039670
 	public async Task PublishAsync(string subject, IEnumerable<ServiceBusMessage> messages, CancellationToken cancellationToken = new())
 	{
@@ -51,6 +53,8 @@ public class ServiceBusBatchPublisher : IBatchMessagePublisher<ServiceBusMessage
 		await using var sender = client.CreateSender(ResolveQueueOrTopicName(subject));
 		await sender.SendMessagesAsync(messages, cancellationToken);
 	}
+
+	#endregion
 
 	private string ResolveQueueOrTopicName(string subject)
 	{

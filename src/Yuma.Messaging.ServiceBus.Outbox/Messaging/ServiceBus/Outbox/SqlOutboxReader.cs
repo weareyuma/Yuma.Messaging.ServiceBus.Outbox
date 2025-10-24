@@ -1,13 +1,13 @@
 #region Copyright & License
 
 // Copyright © 2024-2025 Yuma
-//
+// 
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
-//
+// 
 // http://www.apache.org/licenses/LICENSE-2.0
-//
+// 
 // Unless required by applicable law or agreed to in writing, software
 // distributed under the License is distributed on an "AS IS" BASIS,
 // WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
@@ -57,6 +57,8 @@ public class SqlOutboxReader : IOutboxReader<ServiceBusMessage>
 		ArgumentNullException.ThrowIfNull(settings);
 		_settings = settings.Value;
 	}
+
+	#region IOutboxReader<ServiceBusMessage> Members
 
 	/// <summary>Dequeues a batch of <see cref="ServiceBusMessage"/> instances from the SQL Server–backed outbox store.</summary>
 	/// <param name="transaction">The active database transaction used for the dequeue operation.</param>
@@ -119,6 +121,8 @@ public class SqlOutboxReader : IOutboxReader<ServiceBusMessage>
 		return (subject, await ExtractMessagesFromReader(reader, cancellationToken).ToArrayAsync(cancellationToken));
 		// @formatter:wrap_chained_method_calls restore
 	}
+
+	#endregion
 
 	private readonly OutboxSettings _settings;
 }
